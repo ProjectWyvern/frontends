@@ -16,4 +16,5 @@ Check out the open issues for bounties, or feel free to submit your own ideas vi
 
 ### Concepts
 
+- [Smart Contract Marketplace](concepts/smart-contract-marketplace)
 - [Wyvern Exchange](concepts/example) (example)
